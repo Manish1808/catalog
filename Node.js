@@ -1,6 +1,7 @@
 const fs = require('fs');
 
 const data = require('./input1.json');
+//const data = require('./input.json');
 const k = Number(data.keys.k);
 let points = [];
 
